@@ -142,19 +142,19 @@ a {
   display: flex;
   align-items: stretch;
   flex-wrap: wrap;
-  min-height: 480px;
+  min-height: 320px;
 }
 
 .hero-content {
   flex: 1 1 320px;
-  padding: 4rem 2rem;
+  padding: 2.5rem 2rem;
   display: flex;
   flex-direction: column;
   justify-content: center;
 }
 
 .hero h1 {
-  font-size: 2.75rem;
+  font-size: 2.25rem;
   font-weight: 800;
   line-height: 1.15;
   font-family: var(--font-heading);
@@ -176,7 +176,8 @@ a {
 }
 
 .hero-photo-wrap {
-  flex: 1 1 320px;
+  flex: 1 1 260px;
+  max-width: 320px;
   min-height: 320px;
   position: relative;
   overflow: hidden;
@@ -199,21 +200,19 @@ a {
 
 .featured-grid {
   display: flex;
-  gap: 1.5rem;
+  gap: 2.5rem;
   flex-wrap: wrap;
+  align-items: center;
 }
 
-.featured-placeholder {
-  flex: 1 1 160px;
-  min-height: 90px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 1px dashed #ccc;
-  border-radius: 6px;
-  background: var(--color-bg-muted);
-  color: #999;
-  font-size: 0.9rem;
+.featured-logo {
+  flex: 1 1 120px;
+  max-width: 140px;
+  max-height: 48px;
+  width: auto;
+  object-fit: contain;
+  filter: grayscale(100%);
+  opacity: 0.7;
 }
 
 /* Services */
@@ -303,7 +302,8 @@ footer {
   }
 
   .hero-photo-wrap {
-    min-height: 260px;
+    max-width: none;
+    min-height: 200px;
     order: -1;
   }
 
@@ -315,6 +315,6 @@ footer {
   }
 
   .featured-grid {
-    flex-direction: column;
+    justify-content: center;
   }
 }
