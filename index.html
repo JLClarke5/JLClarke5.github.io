@@ -36,29 +36,52 @@
   </script>
 </head>
 <body>
+  <nav class="site-nav">
+    <a href="#top" class="nav-logo"><span class="logo-bold">Jacob</span> <span class="logo-light">Clarke</span></a>
+    <div class="nav-links">
+      <a href="#featured">Featured</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+    </div>
+    <a class="cta-button nav-cta" href="mailto:JLClarke5@gmail.com">Email me</a>
+  </nav>
   <main>
-    <header class="hero">
+    <header class="hero" id="top">
       <div class="hero-content">
-        <p class="hero-name">Jacob Clarke</p>
         <h1>Show up first. In Google. In ChatGPT.</h1>
+        <div class="accent-line"></div>
         <p class="hero-subhead">Ongoing SEO + GEO strategy that keeps your business visible everywhere people — and AI — search.</p>
         <a class="cta-button" href="mailto:JLClarke5@gmail.com">Email me</a>
       </div>
-      <img class="hero-photo" src="assets/headshot.jpg" alt="Portrait of Jacob Clarke" width="400" height="500" fetchpriority="high">
+      <div class="hero-photo-wrap">
+        <img class="hero-photo" src="assets/headshot.jpg" alt="Portrait of Jacob Clarke" width="400" height="500" fetchpriority="high">
+      </div>
     </header>
-    <section class="services">
+
+    <section class="featured" id="featured">
+      <h2>Featured in</h2>
+      <div class="featured-grid">
+        <div class="featured-placeholder">Coming soon</div>
+        <div class="featured-placeholder">Coming soon</div>
+        <div class="featured-placeholder">Coming soon</div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
       <div class="service-card">
         <h2>Ongoing SEO/GEO Strategy</h2>
         <p>Search has split in two. People still Google you — but they're also asking ChatGPT, Perplexity, and Gemini for recommendations. I run an ongoing strategy that keeps your business ranking in classic search <em>and</em> getting cited in AI answers: technical audits, content built for both search crawlers and language models, structured data AI engines can actually parse, and regular reporting so you always know where you stand.</p>
         <p class="service-fit">Built for growing service businesses and brands who want steady, compounding visibility — not a one-time audit that gathers dust.</p>
       </div>
     </section>
-    <section class="about">
+
+    <section class="about" id="about">
       <h2>Why SEO and GEO together</h2>
       <p>I'm Jacob Clarke, a marketing consultant who works as a fractional CMO for growing service businesses. For years, ranking in Google was the whole game. That's no longer true — a growing share of the people looking for a business like yours are asking an AI assistant instead of typing into a search bar, and most sites aren't built to be found that way.</p>
       <p>My work sits at that intersection: the same technical and content fundamentals that earn strong Google rankings, extended and adapted so AI answer engines can find, trust, and cite your business too. It's one ongoing strategy, not two separate projects.</p>
     </section>
-    <section class="closing-cta">
+
+    <section class="closing-cta" id="contact">
       <h2>Ready to show up everywhere people search?</h2>
       <a class="cta-button" href="mailto:JLClarke5@gmail.com">Email me</a>
     </section>
