@@ -132,3 +132,23 @@ a {
   margin-bottom: 1rem;
   color: var(--color-text-dark);
 }
+
+.closing-cta {
+  background: linear-gradient(135deg, var(--color-navy-dark), var(--color-navy-light));
+  color: #fff;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.closing-cta h2 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+footer {
+  padding: 1.5rem 2rem;
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+}
