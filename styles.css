@@ -59,7 +59,7 @@ a {
 
 .logo-light {
   font-weight: 400;
-  color: var(--color-text-muted);
+  color: var(--color-text-dark);
 }
 
 .nav-links {
@@ -228,11 +228,6 @@ a {
 
 .service-card p {
   margin-bottom: 1rem;
-}
-
-.service-fit {
-  color: var(--color-text-muted);
-  font-style: italic;
 }
 
 /* About */
