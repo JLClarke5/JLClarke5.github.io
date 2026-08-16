@@ -169,6 +169,12 @@ a {
   margin: 1.25rem 0;
 }
 
+.hero-subhead {
+  font-size: 1.1rem;
+  color: #d6d6d6;
+  margin-bottom: 1.5rem;
+}
+
 .hero-photo-wrap {
   flex: 1 1 260px;
   max-width: 320px;
