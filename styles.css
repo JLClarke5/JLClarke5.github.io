@@ -151,6 +151,7 @@ a {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  align-items: flex-start;
 }
 
 .hero h1 {
@@ -166,13 +167,6 @@ a {
   height: 3px;
   background: var(--color-navy-light);
   margin: 1.25rem 0;
-}
-
-.hero-subhead {
-  font-size: 1.1rem;
-  color: #d6d6d6;
-  margin-bottom: 1.5rem;
-  max-width: 28rem;
 }
 
 .hero-photo-wrap {
@@ -217,13 +211,12 @@ a {
 
 .services {
   background: var(--color-bg-light);
-  padding: 4rem 2rem;
-  display: flex;
-  justify-content: center;
 }
 
 .service-card {
   max-width: 40rem;
+  margin: 0 auto;
+  padding: 4rem 2rem;
 }
 
 .service-card p {
@@ -301,7 +294,7 @@ footer {
   }
 
   .featured,
-  .services,
+  .service-card,
   .about,
   .closing-cta {
     padding: 3rem 1.5rem;
